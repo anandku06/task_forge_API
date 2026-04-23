@@ -1,0 +1,13 @@
+{
+  "name": "taskCrud_API",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.6",
+    "hono": "^4.12.14"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
